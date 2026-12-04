@@ -1,0 +1,29 @@
+{
+  "name": "hello-react",
+  "version": "1.0.0",
+  "description": "This is React Application",
+  "keywords": [
+    "react",
+    "react",
+    "application"
+  ],
+  "homepage": "https://github.com/srinivasa-vummidi/hello-react#readme",
+  "bugs": {
+    "url": "https://github.com/srinivasa-vummidi/hello-react/issues"
+  },
+  "repository": {
+    "url": "git+https://github.com/srinivasa-vummidi/hello-react.git"
+  },
+  "license": "ISC",
+  "author": "Srinivasa Vummidi",
+  "type": "commonjs",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  },
+  "dependencies": {
+    "react": "^19.3.1"
+  }
+}
