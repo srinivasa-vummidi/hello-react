@@ -7,7 +7,7 @@ const LIGHTS = {
   green:  { duration: 5000, next: "red" },
 };
 
-function App() {
+export function TraffiLightController() {
   const [active, setActive] = useState("red");
 
   useEffect(()=> {
@@ -49,4 +49,4 @@ function App() {
   )
 }
 
-export default App
+
